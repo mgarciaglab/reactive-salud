@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ReActive Salud: fisioterapia, readaptación deportiva, rehabilitación con realidad virtual y seguimiento digital en Salamanca. Proyecto académico.">
+  <meta name="theme-color" content="#102e3b">
+  <title>ReActive Salud | Recupera tu movimiento</title>
+  <style>
+    :root{--ink:#15313d;--ink2:#3c5863;--teal:#087d78;--green:#83caa5;--mint:#eaf8ef;--bg:#f6f9f7;--white:#fff;--border:#dbe8e2;--radius:23px;--shadow:0 15px 45px rgba(25,65,65,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}img{max-width:100%}::selection{background:#b9eacb;color:#133a35}
+    .container{width:min(1150px,calc(100% - 44px));margin:auto}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.19em;font-weight:800;color:var(--teal)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.7rem,6.4vw,5.45rem);line-height:1.08;letter-spacing:-.06em;margin-bottom:22px}h2{font-size:clamp(2rem,4.6vw,3.35rem);letter-spacing:-.045em;line-height:1.17;margin-bottom:18px}h3{font-size:1.2rem;line-height:1.3}p{color:var(--ink2)}.lead{font-size:1.1rem;max-width:570px}.section{padding:95px 0}.section-intro{max-width:690px;margin-bottom:36px}.section-intro p{font-size:1.05rem}
+    .site-header{background:rgba(255,255,255,.93);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--border);backdrop-filter:blur(14px)}.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}.brand{display:inline-flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.035em;font-size:1.27rem;white-space:nowrap}.brand-mark{background:var(--teal);color:#fff;width:39px;height:39px;display:grid;place-items:center;border-radius:12px;font-size:1.3rem;transform:rotate(-7deg)}.brand-mark span{transform:rotate(7deg)}.brand em{font-style:normal;color:var(--teal)}nav{display:flex;align-items:center;gap:24px;font-size:.92rem;font-weight:650}nav a:hover,.footer-links a:hover{color:var(--teal)}.nav-cta,.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--teal);color:white;border:1px solid var(--teal);border-radius:999px;padding:13px 23px;font-weight:750;transition:transform .15s ease,background .15s ease;box-shadow:0 9px 22px rgba(8,125,120,.15)}.btn:hover,.nav-cta:hover{transform:translateY(-2px);background:#065e5a}.btn-light{background:#fff;color:var(--ink);border-color:#fff;box-shadow:none}.btn-light:hover{background:#e9f8f2;color:var(--ink)}.menu-btn{display:none;background:transparent;border:0;font-size:1.4rem;color:var(--ink);padding:8px}
+    .hero{background:linear-gradient(135deg,#ecf7ed 0%,#f6faf7 52%,#e1f4ee 100%);overflow:hidden}.hero-inner{min-height:650px;display:grid;grid-template-columns:1.07fr .93fr;gap:55px;align-items:center;padding:77px 0}.hero .tag{display:inline-flex;gap:9px;align-items:center;background:white;border:1px solid #cce8d7;border-radius:999px;padding:8px 15px;font-size:.81rem;color:var(--teal);font-weight:750;margin-bottom:28px}.hero h1 span{color:var(--teal)}.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:31px}.hero-meta{display:flex;gap:24px;margin-top:42px;font-size:.87rem;font-weight:700;color:var(--ink2)}.hero-meta span:before{content:'✓';color:var(--teal);padding-right:8px}.visual{min-height:490px;position:relative;display:grid;place-items:center}.visual-circle{height:min(440px,40vw);width:min(440px,40vw);border-radius:50%;background:linear-gradient(140deg,#bfe9d1,#60afa1);box-shadow:0 30px 100px #64ac9940;display:grid;place-items:center;position:relative}.person-illustration{position:relative;width:245px;height:295px}.human-head{position:absolute;top:22px;left:95px;background:#f0b894;border-radius:50%;width:58px;height:67px;z-index:2}.human-hair{position:absolute;top:12px;left:91px;width:62px;height:33px;background:#1d414c;border-radius:50% 50% 20% 20%;z-index:3}.human-body{position:absolute;top:90px;left:53px;background:#fff;border-radius:32px 32px 18px 18px;width:143px;height:119px;transform:rotate(-6deg);box-shadow:0 8px 18px #355c5030}.human-arm-l{position:absolute;top:105px;left:27px;background:#f0b894;width:38px;height:108px;border-radius:25px;transform:rotate(21deg)}.human-arm-r{position:absolute;top:100px;right:25px;background:#f0b894;width:35px;height:113px;border-radius:25px;transform:rotate(-24deg)}.human-leg-l{position:absolute;top:185px;left:65px;background:#153f51;width:49px;height:110px;border-radius:20px;transform:rotate(15deg)}.human-leg-r{position:absolute;top:184px;right:48px;background:#153f51;width:49px;height:110px;border-radius:20px;transform:rotate(-18deg)}.plus{position:absolute;color:#fff;font-size:3rem;font-weight:200;top:26px;right:33px}.visual-card{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:14px 17px;display:flex;gap:11px;align-items:center;font-size:.87rem;font-weight:750}.visual-card small{display:block;color:var(--ink2);font-weight:450}.visual-card .iconbox{font-size:1.6rem}.vc1{left:-18px;bottom:87px}.vc2{right:-19px;top:70px}.vc3{right:-35px;bottom:28px}
+    .stats{background:#fff;border-block:1px solid var(--border)}.stats-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:27px 0;gap:25px}.stat{display:flex;justify-content:center;align-items:center;gap:12px;font-size:.95rem;font-weight:750}.stat b{font-size:1.45rem;color:var(--teal)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{padding:29px;border-radius:var(--radius);background:#fff;border:1px solid var(--border);box-shadow:0 8px 23px rgba(24,69,57,.035);transition:transform .2s}.service:hover{transform:translateY(-5px)}.service .service-icon{width:55px;height:55px;border-radius:18px;display:grid;place-items:center;background:var(--mint);font-size:1.7rem;margin-bottom:24px}.service h3{margin-bottom:9px}.service p{margin-bottom:0;font-size:.94rem}
+    .dark{background:#113540;color:#fff}.dark h2,.dark h3{color:#fff}.dark p{color:#d2e5e7}.dark .eyebrow{color:#8bdbb6}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.tech-graphic{background:linear-gradient(140deg,#25596a,#13665f);min-height:410px;border:1px solid #ffffff24;border-radius:29px;display:grid;place-items:center;position:relative;overflow:hidden}.tech-graphic:before,.tech-graphic:after{content:'';width:320px;height:320px;border:1px solid #d4fff431;border-radius:50%;position:absolute}.tech-graphic:after{width:450px;height:450px}.vr{font-size:9rem;z-index:1;filter:drop-shadow(0 12px 12px #0004)}.tech-badge{position:absolute;z-index:2;bottom:30px;left:28px;background:#ffffffec;color:#145247;padding:11px 17px;border-radius:12px;font-weight:800;font-size:.84rem}.check-list{padding:0;list-style:none;margin:25px 0}.check-list li{padding:9px 0 9px 31px;position:relative;color:#d2e5e7}.check-list li:before{content:'✓';position:absolute;left:0;color:#8bdbb6;font-weight:900}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:19px}.step{padding:27px;border-radius:21px;background:white;border:1px solid var(--border);position:relative}.step-num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#dcf2e8;color:var(--teal);font-weight:900;margin-bottom:25px}.step p{font-size:.93rem;margin:0}.quote-band{background:#dcefe8;padding:42px;border-radius:24px;margin-top:55px;display:flex;gap:24px;align-items:center}.quote-band .quote-icon{font-size:2.5rem}.quote-band p{margin:0;color:var(--ink);font-size:1.12rem;font-weight:700}
+    .faq-area{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}.faq-items{display:grid;gap:12px}.faq-item{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden}.faq-item button{width:100%;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;color:var(--ink);font-weight:750}.faq-item button span:last-child{display:grid;place-items:center;flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--mint);color:var(--teal);font-size:1.1rem;transition:transform .2s}.faq-item[data-open=true] button span:last-child{transform:rotate(45deg)}.faq-answer{display:none;padding:0 24px 20px}.faq-item[data-open=true] .faq-answer{display:block}.faq-answer p{margin:0;font-size:.96rem}
+    .booking{background:linear-gradient(140deg,#d8f1e7,#eff9f3)}.booking-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}.booking-info p{max-width:410px}.note{margin-top:28px;font-size:.86rem;background:#ffffff9c;padding:14px 17px;border-radius:12px;border:1px solid var(--border)}.form-card{border-radius:24px;background:#fff;padding:32px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:grid;gap:6px;margin-bottom:17px}.field label{font-weight:700;font-size:.88rem}.field input,.field select,.field textarea{width:100%;padding:13px 14px;background:#f9fbfa;border:1px solid #d2e2dd;border-radius:11px;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #65bfa6;outline-offset:1px}.form-message{margin:15px 0 0;padding:13px;border-radius:10px;background:#e7f5ed;color:#195544;display:none;font-size:.93rem}.form-message.visible{display:block}.required{color:#a84343}.form-card .btn{border:0;width:100%}
+    footer{background:#0d2b36;color:white;padding:55px 0 30px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px}.footer-grid p{color:#b9cdd0;max-width:390px}.footer-grid h3{font-size:1rem}.footer-links{display:grid;gap:10px;color:#c6d7d9;font-size:.93rem}.footer-bottom{border-top:1px solid #ffffff25;margin-top:45px;padding-top:24px;color:#b9cdd0;font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:950px){nav{gap:12px;font-size:.85rem}.hero-inner{gap:20px}.visual-card{font-size:.77rem}.vc1{left:-4px}.vc2,.vc3{right:0}.split{gap:35px}.faq-area{gap:35px}}
+    @media(max-width:760px){.header-inner{min-height:68px}.menu-btn{display:block}.nav-cta{display:none}nav{display:none;position:absolute;left:0;right:0;top:68px;background:white;border-bottom:1px solid var(--border);padding:15px 22px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 15px 30px #0001}nav.open{display:flex}nav a{padding:13px 0}.hero-inner{grid-template-columns:1fr;padding:67px 0 48px;min-height:0}.hero h1{font-size:clamp(2.65rem,12vw,4.1rem)}.visual{min-height:370px}.visual-circle{height:330px;width:330px}.visual-card{padding:10px;max-width:145px}.vc1{left:0;bottom:10px}.vc2{top:3px}.vc3{right:0;bottom:0}.person-illustration{transform:scale(.8)}.stats-inner{grid-template-columns:1fr;gap:15px}.stat{justify-content:start}.section{padding:67px 0}.cards,.steps{grid-template-columns:1fr 1fr}.split,.faq-area,.booking-layout{grid-template-columns:1fr;gap:32px}.tech-graphic{min-height:320px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+    @media(max-width:510px){.container{width:min(100% - 32px,1150px)}.cards,.steps,.form-grid{grid-template-columns:1fr}.form-card{padding:23px}.hero-meta{display:grid;gap:8px}.visual{min-height:330px}.visual-circle{height:275px;width:275px}.person-illustration{transform:scale(.65)}.visual-card{font-size:.7rem}.vc1{left:-7px}.vc2{right:-7px}.quote-band{padding:25px;gap:13px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+    /* Mejora de legibilidad y contraste accesible */
+    :root { --ink:#102735; --ink2:#29414d; --teal:#075c58; --green:#28785f; --mint:#e5f4ec; --bg:#f5f8f7; --border:#bfcfc9; }
+    body { color:var(--ink); }
+    p, .lead, .section-intro p, .service p, .step p, .faq-answer p { color:var(--ink2); }
+    .eyebrow, .hero h1 span, .brand em, .stat b { color:var(--teal); }
+    .hero-meta, .visual-card small, .note, .booking-info p { color:var(--ink2); }
+    .hero .tag { color:#07534f; border-color:#8ab9ac; }
+    .btn,.nav-cta { background:#075c58; border-color:#075c58; color:#fff; box-shadow:0 8px 20px rgba(3,45,45,.18); }
+    .btn:hover,.nav-cta:hover { background:#043e3b; color:#fff; }
+    .btn-light { color:#10333b; background:#fff; border-color:#fff; }
+    .btn-light:hover { color:#102735; background:#eaf7f0; }
+    .service,.step,.faq-item,.form-card { border-color:#c1d1cb; }
+    .step-num,.faq-item button span:last-child { color:#064f4b; background:#d2ecdd; }
+    .faq-item button { color:#102735; font-size:1.02rem; }
+    .faq-item[data-open=true] { border-color:#448e78; box-shadow:0 3px 0 #448e7826; }
+    .dark { background:#092d37; }
+    .dark p,.dark .check-list li { color:#f0f9f8; }
+    .dark .eyebrow,.dark .check-list li:before { color:#baf5d6; }
+    footer { background:#092630; }
+    .footer-grid p,.footer-links,.footer-bottom { color:#f0f6f5; }
+    footer a:hover,.footer-links a:hover { color:#baf5d6; }
+    .tech-badge { color:#103e38; }
+    .field label { color:#18333f; }
+    .field input,.field select,.field textarea { color:#152f3a; background:#fff; border-color:#839e97; }
+    .field input::placeholder,.field textarea::placeholder { color:#5a6d72; opacity:1; }
+    .form-message { background:#dbf3e6; color:#164b3b; }
+    .required { color:#a72828; }
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:3px solid #bf6017; outline-offset:3px; }
+
+    /* Contraste alto: letras oscuras en fondos claros y blancas en fondos oscuros. */
+    :root { --ink:#111827; --ink2:#17212f; --teal:#064e3b; --green:#064e3b; --border:#9ca3af; }
+    body { color:#111827; background:#ffffff; font-size:17px; }
+    h1,h2,h3,h4,.service h3,.step h3 { color:#101827; }
+    p,.lead,.section-intro p,.service p,.step p,.faq-answer p,.booking-info p,
+    .hero-meta,.visual-card small,.note,.field label,.stat,.quote-band p { color:#17212f; }
+    .eyebrow,.hero h1 span,.brand em,.stat b,.hero .tag { color:#064e3b; }
+    .hero,.booking,.faq-area { color:#111827; }
+    nav a,.brand,.faq-item button,.footer-links a { font-weight:750; }
+    .btn,.nav-cta,.form-card .btn { background:#064e3b; border-color:#064e3b; color:#ffffff; }
+    .btn:hover,.nav-cta:hover,.form-card .btn:hover { background:#02372c; color:#fff; }
+    .btn-light { background:#ffffff; border-color:#ffffff; color:#111827; }
+    .btn-light:hover { background:#edfdf5; color:#111827; }
+    .dark,footer { background:#101f2c; color:#fff; }
+    .dark h1,.dark h2,.dark h3,.dark h4,.dark p,.dark li,
+    .dark .check-list li,.dark .section-intro p,footer p,footer h3,
+    footer .brand,footer .brand em,footer .footer-links,footer .footer-links a,
+    footer .footer-bottom,footer .footer-bottom span { color:#ffffff; }
+    .dark .eyebrow,.dark .check-list li:before { color:#d3ffdc; }
+    .dark .btn-light { color:#111827; }
+    .faq-item { background:#fff; border:2px solid #a5b4ad; }
+    .faq-item button { color:#111827; font-size:1.06rem; }
+    .faq-answer p { color:#17212f; font-size:1rem; }
+    .field input,.field select,.field textarea { background:#ffffff; color:#111827; border:2px solid #64748b; }
+    .field input::placeholder,.field textarea::placeholder { color:#475569; opacity:1; }
+    .tech-badge { background:#fff; color:#111827; }
+    .quote-band,.step,.service,.form-card { color:#111827; }
+    .visual-card,.visual-card small { color:#111827; }
+  
+    /* Versión de lectura: ningún texto blanco sobre fondos de contenido. */
+    :root { --ink:#111111; --ink2:#202020; --teal:#164936; }
+    body, main, section, footer { color:#111111; }
+    .dark, footer { background:#e6f1eb !important; color:#111111 !important; }
+    .dark h1,.dark h2,.dark h3,.dark h4,.dark p,.dark li,
+    .dark .check-list li,.dark .section-intro p,.dark .eyebrow,
+    footer p,footer h2,footer h3,footer .brand,footer .brand em,
+    footer .footer-links,footer .footer-links a,footer .footer-bottom,
+    footer .footer-bottom span { color:#111111 !important; }
+    .dark .check-list li:before { color:#164936 !important; }
+    .btn,.nav-cta,.form-card .btn,.btn-light,
+    .btn:hover,.nav-cta:hover,.form-card .btn:hover,.btn-light:hover {
+       background:#c8ead6 !important; border:2px solid #23553d !important;
+       color:#111111 !important; box-shadow:none;
+    }
+    .brand-mark { background:#c8ead6; color:#111111 !important; }
+    .hero,.booking,.stats,.quote-band,.service,.step,.faq-item,.form-card,
+    .visual-card,.tech-badge,.hero .tag { color:#111111; }
+    .tech-graphic { background:linear-gradient(140deg,#b5dfd1,#d7f0e3); border-color:#85b6a0; }
+    .tech-graphic:before,.tech-graphic:after { border-color:#699c87; }
+    .tech-badge { background:#fff; color:#111111; }
+    .plus { color:#164936; }
+    .footer-bottom { border-top-color:#9cafaa; }
+    .footer-links a:hover, footer a:hover { color:#164936 !important; text-decoration:underline; }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="ReActive Salud, inicio"><span class="brand-mark"><span>✚</span></span><span>ReActive <em>Salud</em></span></a>
+      <button class="menu-btn" id="menuButton" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú">☰</button>
+      <nav id="siteNav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a><a href="#tecnologia">Tecnología</a><a href="#como-funciona">Cómo funciona</a><a href="#faq">FAQ</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="#contacto">Solicitar información <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div>
+          <div class="tag">✦ Fisioterapia · Readaptación · Innovación</div>
+          <h1>Vuelve a moverte. <span>Vuelve a ser tú.</span></h1>
+          <p class="lead">Te acompañamos desde la primera valoración hasta tu vuelta a la actividad física, combinando fisioterapia, ejercicio terapéutico y tecnología.</p>
+          <div class="hero-actions"><a class="btn" href="#servicios">Descubre nuestros servicios <span>↗</span></a><a class="btn btn-light" href="#como-funciona">Nuestro método <span>↓</span></a></div>
+          <div class="hero-meta"><span>Atención personalizada</span><span>Seguimiento digital</span></div>
+        </div>
+        <div class="visual" role="img" aria-label="Ilustración de una persona recuperando su movilidad">
+          <div class="visual-circle"><div class="plus">+</div><div class="person-illustration"><div class="human-arm-l"></div><div class="human-arm-r"></div><div class="human-leg-l"></div><div class="human-leg-r"></div><div class="human-body"></div><div class="human-head"></div><div class="human-hair"></div></div></div>
+          <div class="visual-card vc1"><span class="iconbox">💚</span><span>Tu recuperación<small>Es nuestra prioridad</small></span></div>
+          <div class="visual-card vc2"><span class="iconbox">📱</span><span>Seguimiento<small>Desde la app</small></span></div>
+          <div class="visual-card vc3"><span class="iconbox">🥽</span><span>Realidad virtual<small>Ejercicios interactivos</small></span></div>
+        </div>
+      </div>
+    </section>
+    <div class="stats"><div class="container stats-inner"><div class="stat"><b>01</b> Evaluación individual</div><div class="stat"><b>02</b> Recuperación progresiva</div><div class="stat"><b>03</b> Seguimiento continuo</div></div></div>
+
+    <section id="servicios" class="section"><div class="container"><div class="section-intro"><div class="eyebrow">Lo que hacemos</div><h2>Servicios para cada etapa de tu recuperación</h2><p>Una propuesta de atención integral, adaptada a las necesidades y objetivos de cada persona.</p></div><div class="cards">
+      <article class="service"><div class="service-icon">🩺</div><h3>Fisioterapia deportiva</h3><p>Valoración y tratamiento de lesiones musculares y articulares para favorecer una recuperación progresiva.</p></article>
+      <article class="service"><div class="service-icon">🏃</div><h3>Readaptación deportiva</h3><p>Trabajo de fuerza, movilidad y estabilidad para preparar la vuelta a la actividad física.</p></article>
+      <article class="service"><div class="service-icon">💪</div><h3>Ejercicio terapéutico</h3><p>Programas de movimiento personalizados, supervisados por profesionales.</p></article>
+      <article class="service"><div class="service-icon">🦴</div><h3>Recuperación postoperatoria</h3><p>Planes individualizados para acompañar los procesos de rehabilitación tras una intervención.</p></article>
+      <article class="service"><div class="service-icon">🛡️</div><h3>Prevención de lesiones</h3><p>Valoraciones funcionales y ejercicios dirigidos a mejorar la condición física y reducir riesgos.</p></article>
+      <article class="service"><div class="service-icon">🥽</div><h3>Rehabilitación con VR</h3><p>Ejercicios interactivos con realidad virtual como complemento al tratamiento tradicional.</p></article>
+    </div></div></section>
+
+    <section class="section dark" id="tecnologia"><div class="container split"><div><div class="eyebrow">Tecnología al servicio de las personas</div><h2>Una recuperación más conectada</h2><p>En ReActive Salud proponemos complementar la atención presencial con herramientas digitales y realidad virtual, siempre bajo supervisión profesional.</p><ul class="check-list"><li>Ejercicios virtuales orientados a movilidad, equilibrio y coordinación.</li><li>Registro de evolución y seguimiento de objetivos.</li><li>Acceso a ejercicios, vídeos explicativos y recordatorios desde la aplicación.</li><li>Reserva de citas y comunicación más sencilla con la clínica.</li></ul><a href="#faq" class="btn btn-light">Resuelve tus dudas ↗</a></div><div class="tech-graphic"><div class="vr" aria-hidden="true">🥽</div><div class="tech-badge">Tecnología + acompañamiento humano</div></div></div></section>
+
+    <section class="section" id="como-funciona"><div class="container"><div class="section-intro"><div class="eyebrow">Nuestro método</div><h2>Un camino claro, paso a paso</h2><p>La recuperación no termina cuando desaparece la molestia. Por eso planteamos un proceso completo, desde la valoración hasta la vuelta a la actividad.</p></div><div class="steps"><article class="step"><div class="step-num">01</div><h3>Evaluamos</h3><p>Conocemos la situación física, las necesidades y los objetivos del paciente.</p></article><article class="step"><div class="step-num">02</div><h3>Planificamos</h3><p>Diseñamos un tratamiento personalizado con ejercicios adecuados a cada caso.</p></article><article class="step"><div class="step-num">03</div><h3>Acompañamos</h3><p>Combinamos terapia, readaptación y, cuando proceda, herramientas digitales.</p></article><article class="step"><div class="step-num">04</div><h3>Reevaluamos</h3><p>Revisamos la evolución y ajustamos el plan hasta completar los objetivos acordados.</p></article></div><div class="quote-band"><span class="quote-icon">✦</span><p>«No se trata solo de tratar una lesión, sino de ayudarte a recuperar confianza en tu movimiento».</p></div></div></section>
+
+    <section class="section" id="faq" style="background:#eef6f1"><div class="container faq-area"><div><div class="eyebrow">Preguntas frecuentes</div><h2>Todo lo que necesitas saber</h2><p>Respondemos a las dudas más comunes sobre nuestros servicios y el funcionamiento previsto de ReActive Salud.</p><a class="btn" href="#contacto">Consultar una duda ↗</a></div><div class="faq-items">
+      <div class="faq-item" data-open="true"><button aria-expanded="true"><span>¿Qué es ReActive Salud?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>Es un proyecto de clínica de fisioterapia, recuperación funcional y readaptación deportiva que busca acompañar al paciente desde la evaluación inicial hasta su vuelta a la actividad física.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿A quién van dirigidos los tratamientos?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>A deportistas amateurs, personas con lesiones musculares o articulares, pacientes en recuperación postoperatoria y personas que desean prevenir lesiones o mejorar su movilidad.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿La realidad virtual sustituye al fisioterapeuta?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>No. La realidad virtual se plantea como una herramienta complementaria. La evaluación, supervisión y adaptación del tratamiento corresponden al profesional sanitario.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿Para qué servirá la aplicación móvil?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>La aplicación prevista permitirá reservar citas, consultar ejercicios y vídeos, recibir recordatorios y registrar la evolución del tratamiento.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿Cuánto durará cada sesión?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>En la planificación del proyecto, las sesiones tienen una duración aproximada de 45 a 60 minutos, según el tipo de tratamiento.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿Qué precios se han previsto?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>El plan académico propone 40 € para una sesión individual de fisioterapia y 45 € para valoraciones, readaptación o rehabilitación con realidad virtual. Son precios orientativos, no una tarifa comercial vigente.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿Dónde estará situada la clínica?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>La propuesta contempla Salamanca, con preferencia por el barrio de Garrido. Todavía no existe una dirección comercial confirmada.</p></div></div>
+      <div class="faq-item" data-open="false"><button aria-expanded="false"><span>¿Se puede reservar cita desde esta página?</span><span aria-hidden="true">+</span></button><div class="faq-answer"><p>Por ahora no. Esta web es un prototipo académico y el formulario inferior muestra una simulación. No envía solicitudes a ninguna clínica ni almacena datos.</p></div></div>
+    </div></div></section>
+
+    <section class="section booking" id="contacto"><div class="container booking-layout"><div class="booking-info"><div class="eyebrow">Estamos construyendo algo diferente</div><h2>Tu próximo paso empieza aquí</h2><p>Explora cómo sería solicitar información o una cita de ReActive Salud. La web forma parte del proyecto académico y todavía no acepta reservas reales.</p><div class="note"><strong>Prototipo académico:</strong> no hay una clínica operativa ni un sistema de envío conectado. No introduzcas información médica o sensible.</div></div><div class="form-card"><h3>Simula tu solicitud</h3><p>Completa los campos para ver una confirmación de demostración.</p><form id="demoForm"><div class="form-grid"><div class="field"><label for="name">Nombre <span class="required">*</span></label><input id="name" type="text" autocomplete="off" maxlength="80" required placeholder="Tu nombre"></div><div class="field"><label for="service">Servicio <span class="required">*</span></label><select id="service" required><option value="">Selecciona uno</option><option>Fisioterapia</option><option>Readaptación deportiva</option><option>Rehabilitación con VR</option><option>Valoración inicial</option><option>Información general</option></select></div></div><div class="field"><label for="date">Fecha orientativa</label><input id="date" type="date"></div><div class="field"><label for="extra">Mensaje opcional (sin datos médicos)</label><textarea id="extra" rows="3" maxlength="250" placeholder="Por ejemplo: prefiero horario de tarde"></textarea></div><button class="btn" type="submit">Ver solicitud de demostración ↗</button><div id="formMessage" class="form-message" role="status" aria-live="polite"></div></form></div></div></section>
+  </main>
+
+  <footer><div class="container"><div class="footer-grid"><div><a class="brand" href="#inicio"><span class="brand-mark"><span>✚</span></span><span>ReActive <em>Salud</em></span></a><p>Fisioterapia, readaptación deportiva y tecnología para acompañar la recuperación. Concepto desarrollado para un trabajo académico de Economía de la Empresa.</p></div><div><h3>Explora</h3><div class="footer-links"><a href="#servicios">Servicios</a><a href="#tecnologia">Tecnología</a><a href="#como-funciona">Nuestro método</a></div></div><div><h3>Información</h3><div class="footer-links"><a href="#faq">Preguntas frecuentes</a><a href="#contacto">Simulación de cita</a><span>Salamanca · Ubicación propuesta</span></div></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> ReActive Salud · Proyecto académico</span><span>Web demostrativa · No presta servicios sanitarios ni recibe reservas</span></div></div></footer>
+  <script>
+    const menuButton=document.getElementById('menuButton');
+    const nav=document.getElementById('siteNav');
+    menuButton.addEventListener('click',()=>{const expanded=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!expanded));nav.classList.toggle('open',!expanded);menuButton.textContent=expanded?'☰':'✕';});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+    document.querySelectorAll('.faq-item button').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq-item');const open=item.dataset.open==='true';item.dataset.open=String(!open);btn.setAttribute('aria-expanded',String(!open));}));
+    const date=document.getElementById('date'); const now=new Date(); const localToday=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=localToday;
+    document.getElementById('demoForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('name').value.trim();const service=document.getElementById('service').value;const d=date.value;if(!name||!service)return;const msg=document.getElementById('formMessage');msg.textContent=`Solicitud de demostración preparada para ${name}: ${service}${d?' el '+new Date(d+'T12:00:00').toLocaleDateString('es-ES'):''}. No se ha enviado ni guardado ningún dato. Esta es una simulación del proyecto ReActive Salud.`;msg.classList.add('visible');});
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
